@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sáamex | Puertas automáticas para garage en Tijuana</title>
+<meta name="description" content="Venta e instalación de puertas automáticas para garage en Tijuana y Baja California. Motores con Wi-Fi, batería de respaldo y presupuesto gratis. Más de 30 años.">
+<meta name="theme-color" content="#0B0D2B">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Sáamex">
+<meta property="og:title" content="Sáamex | Puertas automáticas para garage en Tijuana">
+<meta property="og:description" content="Puertas para garage con doble lámina, motor con Wi-Fi y batería de respaldo. Presupuesto gratis. Más de 30 años abriendo accesos en Baja California.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sáamex · Sistemas de Accesos Automatizados de México",
+  "description": "Venta e instalación de puertas automáticas para garage, portones y puertas peatonales de herrería en Tijuana y Baja California.",
+  "telephone": "+52 664 433 2378",
+  "email": "saamexgerardo@gmail.com",
+  "image": "assets/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Lienzo Charro #42, Col. Rincón Dorado",
+    "addressLocality": "Tijuana",
+    "addressRegion": "B.C.",
+    "addressCountry": "MX"
+  },
+  "areaServed": ["Tijuana", "Tecate", "Rosarito", "Mexicali", "Ensenada"]
+}
+</script>
+</head>
+<body>
+
+<!-- Iconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9.5a13 13 0 0 1 18 0M6 13a8.5 8.5 0 0 1 12 0M9 16.5a4 4 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="20" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.77.46 3.5 1.34 5.02L2 22l5.07-1.33a10 10 0 0 0 4.97 1.31C17.58 22 22 17.5 22 11.96 22 6.5 17.55 2 12.04 2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-abajo" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.2a3.7 3.7 0 1 1-3.7-3.7M14 3c.3 2.6 2 4.2 4.6 4.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-remoto" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="8.5" r="1.7" fill="currentColor"/><circle cx="12" cy="14" r="1.1" fill="currentColor"/><circle cx="12" cy="17.2" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-bateria" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 10.5v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M11.5 8.8l-2.2 3.4h3l-1.6 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-moneda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14.5 9.2c-.5-.8-1.4-1.2-2.5-1.2-1.4 0-2.4.7-2.4 1.8 0 2.5 5 1.2 5 3.9 0 1.1-1.1 1.9-2.6 1.9-1.1 0-2.1-.5-2.6-1.4M12 6.5V8m0 8v1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- Cargador: puerta seccional que se abre -->
+<div id="cargador" role="status" aria-live="polite" aria-label="Cargando Sáamex">
+  <div class="carg__franjas" aria-hidden="true">
+    <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i>
+  </div>
+  <div class="carg__centro">
+    <div class="carg__logo">
+      <svg class="carg__anillo" viewBox="0 0 140 140" aria-hidden="true">
+        <defs><linearGradient id="gAnillo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6C6FD6"/><stop offset="1" stop-color="#5CE1FF"/></linearGradient></defs>
+        <circle cx="70" cy="70" r="64" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/>
+        <circle class="carg__arco" cx="70" cy="70" r="64" fill="none" stroke="url(#gAnillo)" stroke-width="4" stroke-linecap="round" pathLength="100"/>
+      </svg>
+      <span class="carg__chip"><img src="assets/logo.png" alt="Logotipo de Sáamex" width="90" height="87"></span>
+      <svg class="carg__wifi" viewBox="0 0 60 36" aria-hidden="true"><path d="M6 30a34 34 0 0 1 48 0" /><path d="M14 30a22 22 0 0 1 32 0" /><path d="M22 30a10 10 0 0 1 16 0" /></svg>
+    </div>
+    <p class="carg__txt"><span>ABRIENDO ACCESO · </span><b id="cargPct">000%</b></p>
+    <p class="carg__marca">Sáamex · Accesos Automatizados</p>
+  </div>
+</div>
+
+<div class="progreso" aria-hidden="true"><i></i></div>
+<div class="cursor" aria-hidden="true"></div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- Header -->
+<header class="cab" id="cab">
+  <div class="cab__pildora">
+    <a class="cab__marca" href="#inicio" aria-label="Sáamex, ir al inicio">
+      <span class="cab__chip"><img src="assets/logo.png" alt="" width="40" height="39"></span>
+      <span class="cab__nombre"><strong>SÁAMEX</strong><small>ACCESOS AUTOMATIZADOS</small></span>
+    </a>
+    <nav class="cab__nav" aria-label="Navegación principal">
+      <a href="#anatomia">Puertas</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="#tonos">Tonos</a>
+      <a href="#obras">Obras</a>
+      <a href="#cobertura">Cobertura</a>
+    </nav>
+    <a class="btn btn--cobre btn--sm cab__cta" href="#contacto" data-wa="Hola, quiero mi presupuesto para una puerta de garage.">Quiero mi presupuesto</a>
+    <button class="cab__burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__in">
+    <nav aria-label="Menú móvil">
+      <a href="#anatomia">Puertas</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="#tonos">Tonos</a>
+      <a href="#obras">Obras</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#cobertura">Cobertura</a>
+    </nav>
+    <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero mi presupuesto para una puerta de garage.">Quiero mi presupuesto</a>
+    <p class="menu__tel">664 433 2378</p>
+  </div>
+</div>
+
+<main id="contenido">
+
+<!-- S1 HERO -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <div class="hero__fondo" aria-hidden="true">
+    <div class="hero__brillo"></div>
+    <canvas id="red"></canvas>
+    <div class="hero__costuras"></div>
+    <div class="hero__barrido"></div>
+  </div>
+  <div class="cont hero__grid">
+    <div class="hero__texto">
+      <p class="chip-eb h-in" style="--d:0"><svg width="14" height="14" aria-hidden="true"><use href="#i-wifi"/></svg> SISTEMAS DE ACCESOS AUTOMATIZADOS DE MÉXICO · TIJUANA, B.C.</p>
+      <h1 id="h-hero" aria-label="Tu garage se abre con un toque.">
+        <span class="ln" aria-hidden="true"><span style="--l:0">Tu garage</span></span>
+        <span class="ln" aria-hidden="true"><span style="--l:1">se abre</span></span>
+        <span class="ln" aria-hidden="true"><span style="--l:2"><em class="grad">con un toque.</em></span></span>
+      </h1>
+      <p class="lead h-in" style="--d:4">Vendemos e instalamos puertas automáticas para garage: doble lámina, motor con Wi-Fi y batería de respaldo. Elige entre un catálogo enorme de diseños y colores, todos con existencia en nuestra bodega.</p>
+      <div class="hero__ctas h-in" style="--d:5">
+        <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero mi presupuesto gratis para una puerta de garage.">Quiero mi presupuesto gratis <svg width="20" height="20" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <a class="btn btn--fantasma btn--lg" href="#apertura">Ver cómo se abre <svg width="20" height="20" aria-hidden="true"><use href="#i-abajo"/></svg></a>
+      </div>
+      <ul class="hero__chips h-in" style="--d:6">
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-reloj"/></svg> +30 años de experiencia</li>
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-moneda"/></svg> Presupuesto sin costo</li>
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-bateria"/></svg> Wi-Fi + batería de respaldo</li>
+      </ul>
+    </div>
+    <div class="hero__visual h-in" style="--d:3">
+      <div class="hero__marco" id="heroPuerta">
+        <img src="assets/img/021-whatsapp-image-20261229-211731.jpg" alt="Puerta de garage color caoba con puerta peatonal a juego, instalada por Sáamex" width="720" height="1600" fetchpriority="high">
+        <div class="paneles" aria-hidden="true">
+          <div class="panel" style="--i:0"></div><div class="panel" style="--i:1"></div><div class="panel" style="--i:2"></div>
+          <div class="panel" style="--i:3"></div><div class="panel" style="--i:4"></div><div class="panel" style="--i:5"></div>
+        </div>
+        <span class="estado" aria-live="off"><i></i><b id="heroEstado">Cerrada</b></span>
+        <button class="remoto" id="heroRemoto" type="button" aria-label="Abrir o cerrar la puerta de demostración">
+          <svg class="remoto__arcos" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="18"/><circle cx="40" cy="40" r="18"/><circle cx="40" cy="40" r="18"/></svg>
+          <svg class="remoto__ico" width="24" height="24" aria-hidden="true"><use href="#i-remoto"/></svg>
+        </button>
+      </div>
+      <span class="flota"><svg width="16" height="16" aria-hidden="true"><use href="#i-wifi"/></svg> Wi-Fi · Batería de respaldo lista</span>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#marcas" aria-label="Bajar al contenido"><i></i></a>
+</section>
+
+<!-- S2 MARCAS -->
+<section class="marcas" id="marcas" aria-labelledby="h-marcas">
+  <div class="cont marcas__cab rv">
+    <p class="eb">MARCAS</p>
+    <h2 id="h-marcas" class="h-sm">Marcas de prestigio de EE. UU. y motores en los que confías.</h2>
+    <p class="marcas__ap">Trabajamos con marcas de prestigio de EE. UU. y los motores más reconocidos.</p>
+  </div>
+  <div class="cinta" role="group" aria-label="Marcas de puertas">
+    <span class="cinta__et">PUERTAS</span>
+    <div class="cinta__vista"><div class="cinta__pista cinta__pista--a">
+      <div class="cinta__grupo"><span class="m">CHI</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m">AMARR</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m">ZAMARS</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m">CHI</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m">AMARR</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m">ZAMARS</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg></div>
+      <div class="cinta__grupo" aria-hidden="true"><span class="m">CHI</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m">AMARR</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m">ZAMARS</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m">CHI</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m">AMARR</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m">ZAMARS</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg></div>
+    </div></div>
+  </div>
+  <div class="cinta" role="group" aria-label="Marcas de motores">
+    <span class="cinta__et">MOTORES</span>
+    <div class="cinta__vista"><div class="cinta__pista cinta__pista--b">
+      <div class="cinta__grupo"><span class="m m--trazo">Craftsman</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m m--trazo">LiftMaster</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m m--trazo">Chamberlain</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m m--trazo">Craftsman</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m m--trazo">LiftMaster</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg><span class="m m--trazo">Chamberlain</span><svg class="m-w" width="26" height="26" aria-hidden="true"><use href="#i-wifi"/></svg></div>
+      <div class="cinta__grupo" aria-hidden="true"><span class="m m--trazo">Craftsman</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m m--trazo">LiftMaster</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m m--trazo">Chamberlain</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m m--trazo">Craftsman</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m m--trazo">LiftMaster</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg><span class="m m--trazo">Chamberlain</span><svg class="m-w" width="26" height="26"><use href="#i-wifi"/></svg></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- S3 MANIFIESTO + CIFRAS -->
+<section class="manif" id="nosotros" aria-labelledby="h-manif" data-scrub>
+  <div class="cont">
+    <p class="eb rv">QUIÉNES SOMOS</p>
+    <h2 id="h-manif" class="manif__txt" data-palabras>Hace más de 30 años abrimos accesos en Baja California. Hoy los hacemos inteligentes: resistentes por fuera, cálidos por dentro y tan simples como tocar tu celular.</h2>
+    <ul class="cifras">
+      <li class="cifra rv" style="--d:0"><b class="cifra__n"><span data-cuenta="30" data-suf="+">30+</span></b><span>años de experiencia</span></li>
+      <li class="cifra rv" style="--d:1"><b class="cifra__n"><span data-cuenta="5">5</span></b><span>ciudades donde instalamos</span></li>
+      <li class="cifra rv" style="--d:2"><b class="cifra__n"><span data-cuenta="3">3</span></b><span>marcas de motor</span></li>
+      <li class="cifra rv" style="--d:3"><b class="cifra__n"><span data-cuenta="0" data-pre="$">$0</span></b><span>en tu presupuesto</span></li>
+    </ul>
+    <a class="enlace rv" href="#contacto" data-wa="Hola, quiero contarles de mi garage para que me orienten.">Cuéntanos de tu garage <svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+  </div>
+</section>
+
+<!-- S4 APERTURA -->
+<section class="apertura" id="apertura" aria-labelledby="h-apertura" data-scrub="sticky">
+  <div class="apertura__stage">
+    <p class="apertura__pre" aria-hidden="true"><span class="eb eb--claro">LA FACHADA</span>Así se ve tu fachada cuando abrimos.</p>
+    <div class="apertura__marco">
+      <div class="apertura__img">
+        <img src="assets/img/021-whatsapp-image-20261229-211731.jpg" alt="Fachada con puerta de garage color caoba y puerta peatonal a juego, instaladas por Sáamex" width="720" height="1600" loading="lazy">
+      </div>
+      <span class="hot" style="--x:45%;--y:42%"><i></i><b>Acabado color caoba</b></span>
+      <span class="hot" style="--x:80%;--y:50%"><i></i><b>Puerta peatonal a juego</b></span>
+      <span class="hot hot--izq" style="--x:14%;--y:58%"><i></i><b>Riel y herrajes negros</b></span>
+    </div>
+    <div class="apertura__final">
+      <h2 id="h-apertura">Una puerta que se ve, se oye y se siente bien.</h2>
+      <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, vi la puerta color caoba con puerta peatonal y quiero una igual para mi casa.">Quiero una igual para mi casa</a>
+    </div>
+  </div>
+</section>
+
+<!-- S5 ANATOMÍA 3D -->
+<section class="anat" id="anatomia" aria-labelledby="h-anat" data-scrub="sticky" data-paso="0">
+  <div class="anat__stage">
+    <div class="cont anat__grid">
+      <div class="anat__cab">
+        <p class="eb eb--claro">ANATOMÍA DE UNA PUERTA SÁAMEX</p>
+        <h2 id="h-anat">Por dentro, una puerta hecha para durar.</h2>
+      </div>
+      <div class="capas" aria-hidden="true">
+        <div class="capas__bal">
+          <div class="cubo">
+            <div class="slab slab--ext" style="--k:1"></div>
+            <div class="slab slab--nucleo" style="--k:0"></div>
+            <div class="slab slab--int" style="--k:-1"></div>
+            <div class="motor"><i></i></div>
+          </div>
+        </div>
+        <ul class="capas__et">
+          <li class="e1"><span>LÁMINA EXTERIOR</span></li>
+          <li class="e2"><span>NÚCLEO DE POLIURETANO</span></li>
+          <li class="e3"><span>LÁMINA INTERIOR</span></li>
+        </ul>
+        <div class="capas__extra">
+          <svg class="cx-wifi" width="46" height="46"><use href="#i-wifi"/></svg>
+          <span class="cx-bat"><i></i></span>
+        </div>
+      </div>
+      <ol class="pasos">
+        <li class="paso activo" data-i="0"><span class="paso__n">01</span><div><h3>Doble lámina</h3><p>Cada puerta se arma con lámina exterior e interior: más firmeza y un acabado que aguanta el uso diario.</p></div></li>
+        <li class="paso" data-i="1"><span class="paso__n">02</span><div><h3>Poliuretano inyectado</h3><p>Entre ambas láminas va poliuretano inyectado. Aísla y vuelve la puerta más sólida al tacto.</p></div></li>
+        <li class="paso" data-i="2"><span class="paso__n">03</span><div><h3>Motor de marcas probadas</h3><p>La automatizamos con motores Craftsman, LiftMaster o Chamberlain, instalados por nuestro equipo.</p></div></li>
+        <li class="paso" data-i="3"><span class="paso__n">04</span><div><h3>Wi-Fi y batería de respaldo</h3><p>Se abre con tu celular y, si se va la luz, la batería de respaldo la mantiene funcionando.</p></div></li>
+      </ol>
+      <div class="anat__cta">
+        <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero una puerta de garage doble lámina con poliuretano y motor automático.">Quiero una puerta así de sólida</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S6 TECNOLOGÍA -->
+<section class="tec" id="tecnologia" aria-labelledby="h-tec" data-scrub>
+  <div class="tec__halo" aria-hidden="true"></div>
+  <div class="cont tec__grid">
+    <div class="tec__txt rv">
+      <p class="eb">TECNOLOGÍA</p>
+      <h2 id="h-tec">Tu celular es el control remoto.</h2>
+      <p class="lead lead--osc">Wi-Fi integrado y batería de respaldo en cada motor: abre desde la calle, desde la cama o sin luz.</p>
+    </div>
+    <div class="tec__tel rv rv-zoom">
+      <div class="tel" aria-hidden="true">
+        <div class="tel__isla"></div>
+        <div class="tel__pant">
+          <p class="tel__t">Mi garage</p>
+          <p class="tel__s"><span class="s-cerr">● Cerrada</span><span class="s-abi">● Abierta</span></p>
+          <div class="mg"><div class="mg__techo"></div><div class="mg__puerta"></div></div>
+          <div class="tel__btn"><i class="onda"></i><svg width="30" height="30"><use href="#i-wifi"/></svg></div>
+          <p class="tel__ac"><span class="a-abr">Abrir</span><span class="a-cer">Cerrar</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="bento rv">
+      <article class="bt bt--wifi"><svg width="34" height="34" aria-hidden="true"><use href="#i-wifi"/></svg><h3>Wi-Fi integrado</h3><p>Se abre desde tu celular.</p></article>
+      <article class="bt bt--ctrl"><svg width="34" height="34" aria-hidden="true"><use href="#i-remoto"/></svg><h3>Controles</h3><p>Vendemos todo tipo.</p></article>
+      <article class="bt bt--apagon">
+        <div class="ap__escena" aria-hidden="true">
+          <div class="ap__casa"><div class="ap__techo"></div><div class="ap__muro"><div class="ap__puerta"></div></div></div>
+          <svg class="ap__foco" width="34" height="34" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          <span class="ap__bat"><i></i></span>
+        </div>
+        <div class="ap__info">
+          <h3>Si se va la luz, tu puerta sigue funcionando.</h3>
+          <p class="ap__est" aria-hidden="true"><span class="e-a">Todo en orden</span><span class="e-b">Se fue la luz</span><span class="e-c">Sigue funcionando</span></p>
+          <p class="ap__txt">La batería de respaldo mantiene el motor activo cuando hay un apagón.</p>
+          <div class="pildoras"><span>Craftsman</span><span>LiftMaster</span><span>Chamberlain</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="tec__cta rv">
+      <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero abrir mi garage con el celular. ¿Me cotizan un motor con Wi-Fi?">Quiero abrir mi garage con el celular</a>
+    </div>
+  </div>
+</section>
+
+<!-- S7 TONOS -->
+<section class="tonos" id="tonos" aria-labelledby="h-tonos">
+  <div class="cont">
+    <div class="tonos__cab rv">
+      <p class="eb">COLORES Y DISEÑOS</p>
+      <h2 id="h-tonos">Elige tu tono. Verlo es mitad de decidir.</h2>
+      <p class="lead">Un amplio catálogo de diseños y colores, todos con existencia en nuestra bodega.</p>
+    </div>
+    <div class="rv">
+      <div class="cmp" id="cmp">
+        <img class="cmp__base" src="assets/img/tono-03.jpg" alt="Tono 03, puerta de garage en madera gris" width="720" height="465" loading="lazy">
+        <div class="cmp__top"><img src="assets/img/tono-01.jpg" alt="Tono 01, puerta de garage en madera oscura" width="720" height="465" loading="lazy"></div>
+        <span class="cmp__ins cmp__ins--a">TONO 01 · madera oscura</span>
+        <span class="cmp__ins cmp__ins--b">TONO 03 · madera gris</span>
+        <div class="cmp__asa" aria-hidden="true"><span><svg width="22" height="22" viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <input class="cmp__rango" id="cmpRango" type="range" min="0" max="100" value="50" aria-label="Deslizar para comparar el tono 01 y el tono 03">
+      </div>
+    </div>
+    <h3 class="riel-t rv">Diseños que ya instalamos</h3>
+    <div class="riel rv" tabindex="0" aria-label="Galería de diseños instalados, desliza para ver más">
+      <figure class="tj"><img src="assets/img/021-whatsapp-image-20261229-211731.jpg" alt="Puerta de garage color caoba" width="720" height="1600" loading="lazy" style="object-position:50% 50%"><span class="tj__chip">Con existencia</span><figcaption>Caoba</figcaption></figure>
+      <figure class="tj"><img src="assets/img/024-whatsapp-image-20261229-211731.jpg" alt="Puerta de garage color café con líneas blancas" width="720" height="1600" loading="lazy" style="object-position:50% 50%"><span class="tj__chip">Con existencia</span><figcaption>Café con líneas blancas</figcaption></figure>
+      <figure class="tj"><img src="assets/img/033-whatsapp-image-20261229-212401.jpg" alt="Puerta de garage en madera con marco" width="720" height="1600" loading="lazy" style="object-position:50% 50%"><span class="tj__chip">Con existencia</span><figcaption>Madera con marco</figcaption></figure>
+      <figure class="tj"><img src="assets/img/010-whatsapp-image-20261229-210633.jpg" alt="Panel de puerta de garage en grafito liso" width="720" height="1600" loading="lazy" style="object-position:50% 50%"><span class="tj__chip">Con existencia</span><figcaption>Grafito liso · disponible</figcaption></figure>
+    </div>
+    <div class="tonos__cta rv">
+      <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero ver los colores y diseños de puertas que tienen disponibles.">Quiero ver los colores disponibles</a>
+    </div>
+  </div>
+</section>
+
+<!-- S8 BODEGA -->
+<section class="bodega" id="bodega" aria-labelledby="h-bodega" data-scrub>
+  <div class="bodega__foto" aria-hidden="true"><img src="assets/img/012-whatsapp-image-20261229-210634.jpg" alt="" width="720" height="1600" loading="lazy"></div>
+  <div class="bodega__degr" aria-hidden="true"></div>
+  <div class="bodega__laser" aria-hidden="true"></div>
+  <div class="bodega__visor" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="vt vt1">DOBLE LÁMINA</span><span class="vt vt2">POLIURETANO</span><span class="vt vt3">EXISTENCIA</span></div>
+  <div class="cont bodega__grid">
+    <div class="bodega__txt rv">
+      <p class="eb eb--claro">EXISTENCIA EN BODEGA</p>
+      <h2 id="h-bodega">Elige entre puertas que ya están en nuestra bodega.</h2>
+      <p class="lead lead--clara">Diseños y colores reales, a la vista. Ven, compara y decide con la puerta enfrente.</p>
+      <a class="btn btn--cobre btn--lg" href="#cobertura" data-wa="Hola, quiero ir a ver las puertas en su bodega. ¿Me confirman cómo llegar?">Quiero ir a ver las puertas</a>
+    </div>
+    <figure class="bodega__tarj rv">
+      <img src="assets/img/010-whatsapp-image-20261229-210633.jpg" alt="Panel liso de puerta de garage color grafito en bodega" width="720" height="1600" loading="lazy">
+      <figcaption>Panel liso grafito</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- S9 PORTONES -->
+<section class="port" id="portones" aria-labelledby="h-port" data-scrub>
+  <div class="cont port__grid">
+    <div class="port__txt rv">
+      <p class="eb">PORTONES Y HERRERÍA</p>
+      <h2 id="h-port">Portones y puertas peatonales, con el mismo diseño de tu garage.</h2>
+      <p class="lead">Fabricamos y automatizamos portones y puertas peatonales de herrería: igualitos a tu puerta de garage o con un diseño personalizado.</p>
+      <ul class="checks">
+        <li><svg width="22" height="22" aria-hidden="true"><use href="#i-check"/></svg> Mismo diseño que tu puerta de garage</li>
+        <li><svg width="22" height="22" aria-hidden="true"><use href="#i-check"/></svg> Diseños personalizados</li>
+        <li><svg width="22" height="22" aria-hidden="true"><use href="#i-check"/></svg> Automatizados como tu garage</li>
+      </ul>
+      <a class="btn btn--azul btn--lg" href="#contacto" data-wa="Hola, quiero cotizar un portón o puerta peatonal de herrería.">Platícanos de tu portón</a>
+    </div>
+    <div class="collage">
+      <div class="collage__a rv persiana">
+        <img src="assets/img/033-whatsapp-image-20261229-212401.jpg" alt="Puerta de garage y portón peatonal color madera con el mismo diseño" width="720" height="1600" loading="lazy">
+        <div class="lams" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="collage__b rv persiana">
+        <img src="assets/img/028-whatsapp-image-20261229-211916.jpg" alt="Puerta peatonal de herrería con vidrio y jalón largo" width="720" height="1600" loading="lazy">
+        <div class="lams" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="sello" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="sello__giro"><defs><path id="circ" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text><textPath href="#circ" startOffset="0">FABRICAMOS · AUTOMATIZAMOS · A TU MEDIDA · </textPath></text></svg>
+        <svg class="sello__ico" viewBox="0 0 40 40"><path d="M6 20L20 8l14 12v14H6z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 24h16M12 28h16M12 32h16" stroke="currentColor" stroke-width="1.8"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S10 OBRAS -->
+<section class="obras" id="obras" aria-labelledby="h-obras">
+  <div class="obras__stage">
+    <div class="obras__tit cont">
+      <p class="eb eb--claro">OBRAS</p>
+      <h2 id="h-obras">Cada puerta abre una historia.</h2>
+    </div>
+    <div class="obras__vista" tabindex="0" aria-label="Galería de obras, desliza para ver más">
+      <ul class="obras__track">
+        <li class="ob"><figure><img src="assets/img/021-whatsapp-image-20261229-211731.jpg" alt="Puerta color caoba con puerta peatonal instaladas por Sáamex" width="720" height="1600" loading="lazy"><figcaption><span>01 / 10</span>Caoba con puerta peatonal</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/024-whatsapp-image-20261229-211731.jpg" alt="Puerta de garage café con líneas blancas" width="720" height="1600" loading="lazy"><figcaption><span>02 / 10</span>Café con líneas blancas</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/033-whatsapp-image-20261229-212401.jpg" alt="Puerta de garage en madera con portón peatonal" width="720" height="1600" loading="lazy"><figcaption><span>03 / 10</span>Madera con portón peatonal</figcaption></figure></li>
+        <li class="ob ob--v"><figure><img src="assets/img/028-whatsapp-image-20261229-211916.jpg" alt="Puerta peatonal de herrería con vidrio" width="720" height="1600" loading="lazy"><figcaption><span>04 / 10</span>Puerta peatonal con vidrio</figcaption></figure></li>
+        <li class="ob ob--v"><figure><img src="assets/img/029-whatsapp-image-20261229-211916.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>05 / 10</span>Puerta peatonal de herrería</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/018-whatsapp-image-20261229-211538.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>06 / 10</span>Puertas para garage</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/022-whatsapp-image-20261229-211731.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>07 / 10</span>Acabado en grafito</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/026-whatsapp-image-20261229-211916.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>08 / 10</span>Instalación terminada</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/027-whatsapp-image-20261229-211916.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>09 / 10</span>Puerta y portón a juego</figcaption></figure></li>
+        <li class="ob"><figure><img src="assets/img/032-whatsapp-image-20261229-212258.jpg" alt="Trabajo de Sáamex: puertas para garage y portones" width="720" height="1600" loading="lazy"><figcaption><span>10 / 10</span>Diseño a tu gusto</figcaption></figure></li>
+        <li class="ob ob--cta">
+          <div class="ob__cta"><svg width="42" height="42" aria-hidden="true"><use href="#i-wifi"/></svg><h3>¿La siguiente puerta es la tuya?</h3><a class="btn btn--marino btn--lg" href="#contacto" data-wa="Hola, estoy listo, quiero mi presupuesto para mi puerta de garage.">Estoy listo, quiero mi presupuesto</a></div>
+        </li>
+      </ul>
+    </div>
+    <div class="obras__pie cont" aria-hidden="true"><div class="obras__barra"><i></i></div><span class="obras__cont">DESLIZA → 10 OBRAS</span></div>
+  </div>
+</section>
+
+<!-- S11 SERVICIOS -->
+<section class="serv" id="servicios" aria-labelledby="h-serv">
+  <div class="cont">
+    <div class="serv__cab rv">
+      <p class="eb">SERVICIOS</p>
+      <h2 id="h-serv">Un servicio integral, de la puerta nueva al control de repuesto.</h2>
+    </div>
+    <div class="serv__bento">
+      <article class="sv sv--a rv" style="--d:0"><div class="sv__mini sv__mini--puerta" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>Venta e instalación</h3><p>Puertas automáticas para garage, instaladas por nuestro equipo con motor, Wi-Fi y batería de respaldo.</p></article>
+      <article class="sv sv--b rv" style="--d:1"><svg class="sv__ico" width="36" height="36" aria-hidden="true"><use href="#i-pin"/></svg><h3>Portones y puertas peatonales de herrería</h3><p>Fabricamos y automatizamos a tu medida, con el diseño de tu garage.</p></article>
+      <article class="sv sv--c rv" style="--d:2"><svg class="sv__ico sv__llave" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 12h9M18 12v3M21 12v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>Reparaciones</h3><p>Devolvemos tu puerta a la vida.</p></article>
+      <article class="sv sv--d rv" style="--d:3"><svg class="sv__ico sv__ctl" width="36" height="36" aria-hidden="true"><use href="#i-remoto"/></svg><h3>Controles</h3><p>Todo tipo de controles para tu motor.</p></article>
+      <article class="sv sv--e rv" style="--d:4"><svg class="sv__ico" width="36" height="36" aria-hidden="true"><use href="#i-reloj"/></svg><h3>Mantenimiento</h3><p>Tu puerta, siempre lista para abrir.</p></article>
+      <article class="sv sv--f rv" style="--d:5"><svg class="sv__ico" width="36" height="36" aria-hidden="true"><use href="#i-bateria"/></svg><h3>Accesorios</h3><p>Venta de accesorios para tu puerta y tu acceso.</p></article>
+      <article class="sv sv--g rv" style="--d:6"><h3>Presupuestos gratis. Siempre con atención cálida y humana.</h3><a class="btn btn--marino btn--lg" href="#contacto" data-wa="Hola, estoy listo, pídanme el presupuesto de mi puerta de garage.">Estoy listo, pídeme el presupuesto</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- S12 COBERTURA -->
+<section class="cob" id="cobertura" aria-labelledby="h-cob" data-scrub>
+  <div class="cont cob__grid">
+    <div class="cob__txt rv">
+      <p class="eb eb--claro">COBERTURA</p>
+      <h2 id="h-cob">Instalamos en la frontera. Enviamos a todo México.</h2>
+      <ul class="ciudades"><li>Tijuana</li><li>Rosarito</li><li>Tecate</li><li>Ensenada</li><li>Mexicali</li></ul>
+      <a class="btn btn--cobre btn--lg" href="#contacto" data-wa="Hola, quiero la instalación de una puerta de garage en mi ciudad.">Quiero la instalación en mi ciudad</a>
+    </div>
+    <div class="cob__mapa rv">
+      <svg viewBox="0 0 600 420" role="img" aria-label="Esquema de cobertura: Tijuana conectada con Rosarito, Tecate, Ensenada y Mexicali, y envíos a toda la república">
+        <defs><linearGradient id="gLinea" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0883E"/><stop offset="1" stop-color="#5CE1FF"/></linearGradient></defs>
+        <path class="ln-f" id="r1" pathLength="1" d="M170 130 C150 170 130 200 120 240"/>
+        <path class="ln-f" id="r2" pathLength="1" d="M170 130 C150 220 140 290 150 340"/>
+        <path class="ln-f" id="r3" pathLength="1" d="M170 130 C230 100 290 100 340 120"/>
+        <path class="ln-f" id="r4" pathLength="1" d="M170 130 C300 60 400 70 480 110"/>
+        <path class="ln-env" d="M170 130 C260 220 360 290 580 330"/>
+        <path class="ln-sombra" d="M170 130 C260 220 360 290 580 330"/>
+        <path d="M562 318l18 12-20 8" fill="none" stroke="#5CE1FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle r="4" fill="#5CE1FF"><animateMotion dur="3.2s" repeatCount="indefinite" path="M170 130 C150 170 130 200 120 240"/></circle>
+        <circle r="4" fill="#5CE1FF"><animateMotion dur="4.4s" begin="1s" repeatCount="indefinite" path="M170 130 C150 220 140 290 150 340"/></circle>
+        <circle r="4" fill="#5CE1FF"><animateMotion dur="3.6s" begin=".5s" repeatCount="indefinite" path="M170 130 C230 100 290 100 340 120"/></circle>
+        <circle r="4" fill="#5CE1FF"><animateMotion dur="5s" begin="1.5s" repeatCount="indefinite" path="M170 130 C300 60 400 70 480 110"/></circle>
+        <circle r="4" fill="#E0883E"><animateMotion dur="6s" repeatCount="indefinite" path="M170 130 C260 220 360 290 580 330"/></circle>
+        <g class="nodo nodo--hub"><circle class="pulso" cx="170" cy="130" r="14"/><circle class="pulso p2" cx="170" cy="130" r="14"/><circle cx="170" cy="130" r="13" fill="#E0883E"/><text x="170" y="110" text-anchor="middle">TIJUANA</text></g>
+        <g class="nodo"><circle cx="120" cy="240" r="8"/><text x="138" y="244">Rosarito</text></g>
+        <g class="nodo"><circle cx="150" cy="340" r="8"/><text x="168" y="344">Ensenada</text></g>
+        <g class="nodo"><circle cx="340" cy="120" r="8"/><text x="340" y="104" text-anchor="middle">Tecate</text></g>
+        <g class="nodo"><circle cx="480" cy="110" r="8"/><text x="480" y="94" text-anchor="middle">Mexicali</text></g>
+        <text class="env-t" x="560" y="368" text-anchor="end">ENVÍOS A TODA LA REPÚBLICA</text>
+      </svg>
+    </div>
+    <aside class="visita rv" aria-labelledby="h-visita">
+      <svg width="30" height="30" aria-hidden="true"><use href="#i-pin"/></svg>
+      <div>
+        <h3 id="h-visita">Visítanos</h3>
+        <p>Calle Lienzo Charro #42, Col. Rincón Dorado, Tijuana, B.C., a un lado del Blvd. Terán Terán.</p>
+        <a class="enlace enlace--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Lienzo+Charro+42+Col.+Rinc%C3%B3n+Dorado+Tijuana+B.C." target="_blank" rel="noopener">Cómo llegar <svg width="18" height="18" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- S13 CONTACTO -->
+<section class="cont-s" id="contacto" aria-labelledby="h-cont" data-scrub>
+  <div class="cont">
+    <ol class="ruta" aria-label="Cómo trabajamos">
+      <li><span class="ruta__n">1</span><b>Escríbenos</b></li>
+      <li><span class="ruta__n">2</span><b>Recibe tu presupuesto gratis</b></li>
+      <li><span class="ruta__n">3</span><b>Elige diseño y color</b></li>
+      <li><span class="ruta__n">4</span><b>Instalamos y automatizamos</b></li>
+    </ol>
+    <div class="cont-s__grid">
+      <div class="cont-s__txt rv">
+        <p class="eb eb--claro">CONTACTO</p>
+        <h2 id="h-cont">¿Listo para que tu garage se abra con un toque?</h2>
+        <p class="lead lead--clara">Cuéntanos qué necesitas y te respondemos por WhatsApp con tu presupuesto, sin costo y sin compromiso.</p>
+        <ul class="datos">
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-tel"/></svg><a href="tel:+526644332378">664 433 2378</a></li>
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:saamexgerardo@gmail.com">saamexgerardo@gmail.com</a></li>
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-pin"/></svg><span>Calle Lienzo Charro #42, Col. Rincón Dorado, Tijuana, B.C.</span></li>
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-tiktok"/></svg><a href="https://www.tiktok.com/search?q=Saamex%20Puertas" target="_blank" rel="noopener">TikTok: Saamex Puertas</a></li>
+        </ul>
+      </div>
+      <form class="form rv" id="form" novalidate>
+        <div class="campo"><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="¿Cómo te llamas?"><small class="err" hidden>Escribe tu nombre para poder atenderte.</small></div>
+        <div class="campo"><label for="f-ciudad">Ciudad</label>
+          <select id="f-ciudad" name="ciudad"><option>Tijuana</option><option>Tecate</option><option>Rosarito</option><option>Mexicali</option><option>Ensenada</option><option>Otra</option></select></div>
+        <div class="campo"><label for="f-interes">¿Qué necesitas?</label>
+          <select id="f-interes" name="interes"><option>Puerta nueva para garage</option><option>Portón o puerta peatonal</option><option>Reparación o mantenimiento</option><option>Controles o accesorios</option><option>Otro</option></select></div>
+        <div class="campo"><label for="f-msg">Mensaje (opcional)</label><textarea id="f-msg" name="mensaje" rows="3" placeholder="Medidas, color que te gusta, dudas…"></textarea></div>
+        <button class="btn btn--cobre btn--lg btn--bloque" type="submit" id="formBtn"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg> Estoy listo, enviar por WhatsApp</button>
+        <p class="form__ok" id="formOk" hidden role="status">¡Listo! Se abrió WhatsApp con tu mensaje. Si no se abrió, toca el botón de nuevo.</p>
+        <p class="form__nota" id="formNota" hidden>El envío por WhatsApp no está disponible por ahora. Llámanos al 664 433 2378.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="pie__gigante" aria-hidden="true"><span>SÁAMEX</span></div>
+  <div class="cont pie__fila">
+    <a class="pie__marca" href="#inicio" aria-label="Volver al inicio"><span class="cab__chip"><img src="assets/logo.png" alt="Logotipo de Sáamex" width="40" height="39" loading="lazy"></span><strong>Sáamex</strong></a>
+    <nav class="pie__nav" aria-label="Enlaces del pie">
+      <a href="#anatomia">Puertas</a><a href="#tecnologia">Tecnología</a><a href="#tonos">Tonos</a><a href="#obras">Obras</a><a href="#servicios">Servicios</a><a href="#cobertura">Cobertura</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p class="pie__copy">© 2026 Sáamex · Sistemas de Accesos Automatizados de México</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<div class="wa-wrap" id="waWrap">
+  <div class="wa-burbuja" id="waBurbuja" hidden><button type="button" class="wa-cerrar" id="waCerrar" aria-label="Cerrar mensaje">×</button><a href="#contacto" data-wa="Hola, quiero platicar de mi garage.">¿Platicamos de tu garage?</a></div>
+  <a class="wa-flotante" href="#contacto" data-wa="Hola, quiero información sobre puertas automáticas para garage." aria-label="Escribir por WhatsApp a Sáamex"><svg width="30" height="30" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+
+<noscript><style>#cargador{display:none}</style></noscript>
+</body>
+</html>
